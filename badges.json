@@ -1,0 +1,337 @@
+{
+  "name": "AIOStreams Sleek Badges",
+  "groups": [
+    {
+      "id": "res",
+      "name": "Resolution",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "src",
+      "name": "Source",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "vis",
+      "name": "HDR / Visual",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "aud",
+      "name": "Audio",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "ch",
+      "name": "Channels",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "enc",
+      "name": "Codec",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "st",
+      "name": "Status",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    }
+  ],
+  "filters": [
+    {
+      "id": "res-4k",
+      "groupId": "res",
+      "name": "4K",
+      "pattern": "(?i)\\b(2160p|4K)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/res-4k.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "res-2k",
+      "groupId": "res",
+      "name": "2K",
+      "pattern": "(?i)\\b(1440p|2K)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/res-2k.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "res-1080p",
+      "groupId": "res",
+      "name": "1080P",
+      "pattern": "(?i)\\b1080[pi]\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/res-1080p.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "res-720p",
+      "groupId": "res",
+      "name": "720P",
+      "pattern": "(?i)\\b720p\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/res-720p.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "res-sd",
+      "groupId": "res",
+      "name": "SD",
+      "pattern": "(?i)\\b(576p|480p|360p)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/res-sd.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "src-remux",
+      "groupId": "src",
+      "name": "REMUX",
+      "pattern": "(?i)\\bREMUX\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/src-remux.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "src-bluray",
+      "groupId": "src",
+      "name": "BLU-RAY",
+      "pattern": "(?i)^(?!.*\\bREMUX\\b).*\\b(Blu-?Ray|BDRip|BRRip)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/src-bluray.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "src-webdl",
+      "groupId": "src",
+      "name": "WEB-DL",
+      "pattern": "(?i)\\bWEB[- .]?DL\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/src-webdl.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "src-webrip",
+      "groupId": "src",
+      "name": "WEBRIP",
+      "pattern": "(?i)\\bWEB-?Rip\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/src-webrip.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "src-cam",
+      "groupId": "src",
+      "name": "CAM",
+      "pattern": "(?i)\\b(HD)?CAM(Rip)?\\b|\\bTELESYNC\\b|\\bHDTS\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/src-cam.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "vis-dv",
+      "groupId": "vis",
+      "name": "DOLBY VISION",
+      "pattern": "(?i)\\b(DV|DoVi|Dolby[ .-]?Vision)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/vis-dv.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "vis-hdr10plus",
+      "groupId": "vis",
+      "name": "HDR10+",
+      "pattern": "(?i)\\bHDR10(\\+|Plus\\b|P\\b)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/vis-hdr10plus.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "vis-hdr10",
+      "groupId": "vis",
+      "name": "HDR10",
+      "pattern": "(?i)\\bHDR10\\b(?!\\+)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/vis-hdr10.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "vis-hdr",
+      "groupId": "vis",
+      "name": "HDR",
+      "pattern": "(?i)\\bHDR\\b(?![-. ]?10)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/vis-hdr.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "vis-hlg",
+      "groupId": "vis",
+      "name": "HLG",
+      "pattern": "(?i)\\bHLG\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/vis-hlg.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "vis-imax",
+      "groupId": "vis",
+      "name": "IMAX",
+      "pattern": "(?i)\\bIMAX\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/vis-imax.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "vis-10bit",
+      "groupId": "vis",
+      "name": "10-BIT",
+      "pattern": "(?i)\\b10[- ]?bit\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/vis-10bit.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-atmos",
+      "groupId": "aud",
+      "name": "ATMOS",
+      "pattern": "(?i)\\bAtmos\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-atmos.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-truehd",
+      "groupId": "aud",
+      "name": "TRUEHD",
+      "pattern": "(?i)\\bTrue[- .]?HD\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-truehd.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-dtsx",
+      "groupId": "aud",
+      "name": "DTS:X",
+      "pattern": "(?i)\\bDTS[-: .]?X\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-dtsx.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-dtshdma",
+      "groupId": "aud",
+      "name": "DTS-HD MA",
+      "pattern": "(?i)\\bDTS[- .]?HD[- .]?MA\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-dtshdma.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-dts",
+      "groupId": "aud",
+      "name": "DTS",
+      "pattern": "(?i)\\bDTS\\b(?![-: .]?(HD|X|ES)\\b)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-dts.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-ddplus",
+      "groupId": "aud",
+      "name": "DD+",
+      "pattern": "(?i)\\bDD\\+|\\bDDP|\\bE-?AC-?3\\b|Dolby Digital Plus",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-ddplus.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-dd",
+      "groupId": "aud",
+      "name": "DD",
+      "pattern": "(?i)\\bDD\\b(?!\\+)|\\bAC-?3\\b|\\bDD[. ]?[257][. ]1\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-dd.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-flac",
+      "groupId": "aud",
+      "name": "FLAC",
+      "pattern": "(?i)\\bFLAC\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-flac.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "aud-aac",
+      "groupId": "aud",
+      "name": "AAC",
+      "pattern": "(?i)\\bAAC",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/aud-aac.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "ch-71",
+      "groupId": "ch",
+      "name": "7.1",
+      "pattern": "(?<!\\d)(?<!\\d\\.)7[. ]1(?!\\d)(?!\\.\\d)(?!\\s?([GMKT]i?B|[MK]bps))",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/ch-71.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "ch-51",
+      "groupId": "ch",
+      "name": "5.1",
+      "pattern": "(?<!\\d)(?<!\\d\\.)5[. ]1(?!\\d)(?!\\.\\d)(?!\\s?([GMKT]i?B|[MK]bps))",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/ch-51.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "enc-av1",
+      "groupId": "enc",
+      "name": "AV1",
+      "pattern": "(?i)\\bAV1\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/enc-av1.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "enc-hevc",
+      "groupId": "enc",
+      "name": "HEVC",
+      "pattern": "(?i)\\b(HEVC|[xh][ .]?265)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/enc-hevc.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "enc-avc",
+      "groupId": "enc",
+      "name": "AVC",
+      "pattern": "(?i)\\b(AVC|[xh][ .]?264)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/enc-avc.png",
+      "isEnabled": true,
+      "type": "image"
+    },
+    {
+      "id": "st-instant",
+      "groupId": "st",
+      "name": "INSTANT",
+      "pattern": "⚡",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges/st-instant.png",
+      "isEnabled": true,
+      "type": "image"
+    }
+  ]
+}
