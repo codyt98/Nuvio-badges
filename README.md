@@ -9,3 +9,6 @@ Add this in Nuvio → Settings → Streams → Fusion Style → Fusion badge URL
 ```
 https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges.json
 ```
+
+## Quiet pack (61 badges + formatter)
+See [quiet/](quiet/README.md).

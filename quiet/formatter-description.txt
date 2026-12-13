@@ -1,0 +1,3 @@
+{stream.title::exists["{stream.title::title}"||""]}{? ({stream.year})?}{? · {stream.seasonEpisode::join(' ')}?}
+{?🏷️ {stream.releaseGroup}  ?}{stream.bitrate::>0["📊 {stream.bitrate::sbitrate}  "||""]}{stream.seeders::>0["🌱 {stream.seeders}  "||""]}{?🔍 {stream.indexer}?}
+{?ℹ️ {stream.message}?}
