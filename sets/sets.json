@@ -1,0 +1,62 @@
+[
+  {
+    "id": "outline",
+    "title": "Outline",
+    "layout": "Pipe",
+    "note": "Hairline white outlines, pipe-separated text."
+  },
+  {
+    "id": "ink",
+    "title": "Ink",
+    "layout": "Ultra-minimal",
+    "note": "No boxes at all, just text and icons. Shortest text."
+  },
+  {
+    "id": "frost",
+    "title": "Frost",
+    "layout": "Dots",
+    "note": "Frosted-glass pills, clean dot separators, no emoji."
+  },
+  {
+    "id": "paper",
+    "title": "Paper",
+    "layout": "Labelled",
+    "note": "Light off-white pills with dark text; labelled details."
+  },
+  {
+    "id": "slate",
+    "title": "Slate",
+    "layout": "Arrow",
+    "note": "Muted blue-grey pills, arrow-led text."
+  },
+  {
+    "id": "smallcaps",
+    "title": "Small Caps",
+    "layout": "Small caps",
+    "note": "Tight small-caps chips, small-caps text to match. No icons."
+  },
+  {
+    "id": "capsule",
+    "title": "Capsule",
+    "layout": "Emoji-light",
+    "note": "Fully rounded graphite capsules with silver highlights."
+  },
+  {
+    "id": "underline",
+    "title": "Underline",
+    "layout": "Release",
+    "note": "Text with a thin underline bar; shows the full release name."
+  },
+  {
+    "id": "duotone",
+    "title": "Duotone",
+    "layout": "Bracket",
+    "note": "Two-tone chips: a lighter icon block beside the label."
+  },
+  {
+    "id": "gold",
+    "title": "Midnight Gold",
+    "layout": "Diamond",
+    "note": "Black chips with soft gold text and gold highlights."
+  }
+]

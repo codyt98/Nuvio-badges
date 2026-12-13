@@ -1,0 +1,4 @@
+{stream.container::exists["{stream.container::upper}"||""]}{stream.releaseGroup::exists["{stream.container::exists["  ·  "||""]}{stream.releaseGroup}"||""]}{stream.age::exists["{stream.container::exists::or::stream.releaseGroup::exists["  ·  "||""]}{stream.age}"||""]}
+{stream.size::>0["{stream.size::sbytes}"||""]}{stream.bitrate::>0["{stream.size::>0["  ·  "||""]}{stream.bitrate::sbitrate}"||""]}
+{addon.name::exists["{addon.name::truncate(16)}"||""]}{stream.indexer::exists["{addon.name::exists["  ·  "||""]}{stream.indexer::truncate(18)}"||""]}
+{?{stream.message}?}

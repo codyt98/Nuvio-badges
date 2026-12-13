@@ -1,0 +1,389 @@
+{
+  "name": "Frost Player",
+  "groups": [
+    {
+      "id": "st",
+      "name": "Status",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "res",
+      "name": "Resolution",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "src",
+      "name": "Source",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "vis",
+      "name": "Picture",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "aud",
+      "name": "Audio",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "ch",
+      "name": "Channels",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "enc",
+      "name": "Codec",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "lang",
+      "name": "Audio language",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "sub",
+      "name": "Subtitles",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    }
+  ],
+  "filters": [
+    {
+      "id": "frost-4k",
+      "groupId": "res",
+      "name": "4K",
+      "pattern": "(?i)\\b(2160p|4K)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/4k.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-2k",
+      "groupId": "res",
+      "name": "2K",
+      "pattern": "(?i)\\b(1440p|2K)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/2k.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-1080p",
+      "groupId": "res",
+      "name": "1080P",
+      "pattern": "(?i)\\b1080[pi]\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/1080p.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-720p",
+      "groupId": "res",
+      "name": "720P",
+      "pattern": "(?i)\\b720p\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/720p.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-sd",
+      "groupId": "res",
+      "name": "SD",
+      "pattern": "(?i)\\b(576p|480p|360p)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/sd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-dv",
+      "groupId": "vis",
+      "name": "DOLBY VISION",
+      "pattern": "(?i)\\b(DV|DoVi|Dolby[ .-]?Vision)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/dv.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-hdr10plus",
+      "groupId": "vis",
+      "name": "HDR10+",
+      "pattern": "(?i)\\bHDR10(\\+|Plus\\b|P\\b)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/hdr10plus.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-hdr10",
+      "groupId": "vis",
+      "name": "HDR10",
+      "pattern": "(?i)\\bHDR10\\b(?!\\+)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/hdr10.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-hdr",
+      "groupId": "vis",
+      "name": "HDR",
+      "pattern": "(?i)\\bHDR\\b(?![-. ]?10)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/hdr.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-hlg",
+      "groupId": "vis",
+      "name": "HLG",
+      "pattern": "(?i)\\bHLG\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/hlg.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-10bit",
+      "groupId": "vis",
+      "name": "10-BIT",
+      "pattern": "(?i)\\b10[- ]?bit\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/10bit.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-sdr",
+      "groupId": "vis",
+      "name": "SDR",
+      "pattern": "(?i)\\bSDR\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/sdr.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-imax",
+      "groupId": "vis",
+      "name": "IMAX",
+      "pattern": "(?i)\\bIMAX\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/imax.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-atmos",
+      "groupId": "aud",
+      "name": "ATMOS",
+      "pattern": "(?i)\\bAtmos\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/atmos.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-truehd",
+      "groupId": "aud",
+      "name": "TRUEHD",
+      "pattern": "(?i)\\bTrue[- .]?HD\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/truehd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-dtsx",
+      "groupId": "aud",
+      "name": "DTS:X",
+      "pattern": "(?i)\\bDTS[-: .]?X\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/dtsx.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-dtshdma",
+      "groupId": "aud",
+      "name": "DTS-HD MA",
+      "pattern": "(?i)\\bDTS[- .]?HD[- .]?MA\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/dtshdma.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-dtshd",
+      "groupId": "aud",
+      "name": "DTS-HD",
+      "pattern": "(?i)\\bDTS[- .]?HD\\b(?![- .]?MA)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/dtshd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-dts",
+      "groupId": "aud",
+      "name": "DTS",
+      "pattern": "(?i)\\bDTS\\b(?![-: .]?(HD|X)\\b)",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/dts.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-ddplus",
+      "groupId": "aud",
+      "name": "DD+",
+      "pattern": "(?i)\\bDD\\+|\\bDDP|\\bE-?AC-?3\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/ddplus.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-dd",
+      "groupId": "aud",
+      "name": "DD",
+      "pattern": "(?i)\\bDD\\b(?!\\+)|\\bAC-?3\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/dd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-aac",
+      "groupId": "aud",
+      "name": "AAC",
+      "pattern": "(?i)\\bAAC",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/aac.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-flac",
+      "groupId": "aud",
+      "name": "FLAC",
+      "pattern": "(?i)\\bFLAC\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/flac.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-opus",
+      "groupId": "aud",
+      "name": "OPUS",
+      "pattern": "(?i)\\bOpus\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/opus.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-pcm",
+      "groupId": "aud",
+      "name": "PCM",
+      "pattern": "(?i)\\b(L?PCM)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/pcm.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-ch71",
+      "groupId": "ch",
+      "name": "7.1",
+      "pattern": "(?<!\\d)(?<!\\d\\.)7[. ]1(?!\\d)(?!\\.\\d)(?!\\s?([GMKT]i?B|[MK]bps))",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/ch71.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-ch61",
+      "groupId": "ch",
+      "name": "6.1",
+      "pattern": "(?<!\\d)(?<!\\d\\.)6[. ]1(?!\\d)(?!\\.\\d)(?!\\s?([GMKT]i?B|[MK]bps))",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/ch61.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-ch51",
+      "groupId": "ch",
+      "name": "5.1",
+      "pattern": "(?<!\\d)(?<!\\d\\.)5[. ]1(?!\\d)(?!\\.\\d)(?!\\s?([GMKT]i?B|[MK]bps))",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/ch51.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-ch20",
+      "groupId": "ch",
+      "name": "STEREO",
+      "pattern": "(?i)\\b(2[. ]0|stereo)\\b(?!\\s?([GMKT]i?B|[MK]bps))",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/ch20.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-av1",
+      "groupId": "enc",
+      "name": "AV1",
+      "pattern": "(?i)\\bAV1\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/av1.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-hevc",
+      "groupId": "enc",
+      "name": "HEVC",
+      "pattern": "(?i)\\b(HEVC|[xh][ .]?265)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/hevc.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-avc",
+      "groupId": "enc",
+      "name": "AVC",
+      "pattern": "(?i)\\b(AVC|[xh][ .]?264)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/avc.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-en",
+      "groupId": "lang",
+      "name": "EN",
+      "pattern": "(?i)\\b(eng|English)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/en.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-es",
+      "groupId": "lang",
+      "name": "ES",
+      "pattern": "(?i)\\b(spa|Spanish|Español|Latino)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/es.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-fr",
+      "groupId": "lang",
+      "name": "FR",
+      "pattern": "(?i)\\b(fre|fra|French|Français)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/fr.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-de",
+      "groupId": "lang",
+      "name": "DE",
+      "pattern": "(?i)\\b(ger|deu|German|Deutsch)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/de.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-it",
+      "groupId": "lang",
+      "name": "IT",
+      "pattern": "(?i)\\b(ita|Italian|Italiano)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/it.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-pt",
+      "groupId": "lang",
+      "name": "PT",
+      "pattern": "(?i)\\b(por|Portuguese|Português)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/pt.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-ja",
+      "groupId": "lang",
+      "name": "JA",
+      "pattern": "(?i)\\b(jpn|Japanese)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/ja.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-ko",
+      "groupId": "lang",
+      "name": "KO",
+      "pattern": "(?i)\\b(kor|Korean)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/ko.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "frost-hi",
+      "groupId": "lang",
+      "name": "HI",
+      "pattern": "(?i)\\b(hin|Hindi)\\b",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/frost/badges/hi.png?v=1",
+      "isEnabled": true
+    }
+  ]
+}

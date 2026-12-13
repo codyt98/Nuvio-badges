@@ -1,0 +1,4 @@
+{stream.size::>0["Size {stream.size::sbytes}"||""]}{stream.bitrate::>0["{stream.size::>0["  ·  "||""]}Bitrate {stream.bitrate::sbitrate}"||""]}
+{stream.releaseGroup::exists["Group {stream.releaseGroup}"||""]}{stream.age::exists["{stream.releaseGroup::exists["  ·  "||""]}Age {stream.age}"||""]}
+{addon.name::exists["Source {addon.name::truncate(16)}"||""]}{stream.indexer::exists["{addon.name::exists["  ·  "||""]}Indexer {stream.indexer::truncate(18)}"||""]}
+{?Note {stream.message}?}

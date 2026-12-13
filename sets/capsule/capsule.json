@@ -1,0 +1,549 @@
+{
+  "name": "Capsule (Quiet markers)",
+  "groups": [
+    {
+      "id": "st",
+      "name": "Status",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "res",
+      "name": "Resolution",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "src",
+      "name": "Source",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "vis",
+      "name": "Picture",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "aud",
+      "name": "Audio",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "ch",
+      "name": "Channels",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "enc",
+      "name": "Codec",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "lang",
+      "name": "Audio language",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    },
+    {
+      "id": "sub",
+      "name": "Subtitles",
+      "color": "#C9CDD3",
+      "isExpanded": true
+    }
+  ],
+  "filters": [
+    {
+      "id": "capsule-instant",
+      "groupId": "st",
+      "name": "INSTANT",
+      "pattern": "⁣​​​​​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/instant.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-download",
+      "groupId": "st",
+      "name": "DOWNLOAD",
+      "pattern": "⁣​​​​‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/download.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-p2p",
+      "groupId": "st",
+      "name": "P2P",
+      "pattern": "⁣​​​​‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/p2p.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-library",
+      "groupId": "st",
+      "name": "LIBRARY",
+      "pattern": "⁣​​​‌​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/library.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-pack",
+      "groupId": "st",
+      "name": "SEASON PACK",
+      "pattern": "⁣​​​‌​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/pack.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-4k",
+      "groupId": "res",
+      "name": "4K",
+      "pattern": "⁣​​​‌‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/4k.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-2k",
+      "groupId": "res",
+      "name": "2K",
+      "pattern": "⁣​​​‌‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/2k.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-1080p",
+      "groupId": "res",
+      "name": "1080P",
+      "pattern": "⁣​​‌​​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/1080p.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-720p",
+      "groupId": "res",
+      "name": "720P",
+      "pattern": "⁣​​‌​​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/720p.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-sd",
+      "groupId": "res",
+      "name": "SD",
+      "pattern": "⁣​​‌​‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/sd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-remux",
+      "groupId": "src",
+      "name": "REMUX",
+      "pattern": "⁣​​‌​‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/remux.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-bluray",
+      "groupId": "src",
+      "name": "BLU-RAY",
+      "pattern": "⁣​​‌‌​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/bluray.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-webdl",
+      "groupId": "src",
+      "name": "WEB-DL",
+      "pattern": "⁣​​‌‌​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/webdl.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-webrip",
+      "groupId": "src",
+      "name": "WEBRIP",
+      "pattern": "⁣​​‌‌‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/webrip.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-hdrip",
+      "groupId": "src",
+      "name": "HDRIP",
+      "pattern": "⁣​​‌‌‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/hdrip.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-dvd",
+      "groupId": "src",
+      "name": "DVD",
+      "pattern": "⁣​‌​​​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/dvd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-hdtv",
+      "groupId": "src",
+      "name": "HDTV",
+      "pattern": "⁣​‌​​​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/hdtv.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-cam",
+      "groupId": "src",
+      "name": "CAM",
+      "pattern": "⁣​‌​​‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/cam.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-dv",
+      "groupId": "vis",
+      "name": "DOLBY VISION",
+      "pattern": "⁣​‌​​‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/dv.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-hdr10plus",
+      "groupId": "vis",
+      "name": "HDR10+",
+      "pattern": "⁣​‌​‌​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/hdr10plus.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-hdr10",
+      "groupId": "vis",
+      "name": "HDR10",
+      "pattern": "⁣​‌​‌​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/hdr10.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-hdr",
+      "groupId": "vis",
+      "name": "HDR",
+      "pattern": "⁣​‌​‌‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/hdr.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-hlg",
+      "groupId": "vis",
+      "name": "HLG",
+      "pattern": "⁣​‌​‌‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/hlg.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-10bit",
+      "groupId": "vis",
+      "name": "10-BIT",
+      "pattern": "⁣​‌‌​​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/10bit.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-sdr",
+      "groupId": "vis",
+      "name": "SDR",
+      "pattern": "⁣​‌‌​​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/sdr.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-3d",
+      "groupId": "vis",
+      "name": "3D",
+      "pattern": "⁣​‌‌​‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/3d.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-imax",
+      "groupId": "vis",
+      "name": "IMAX",
+      "pattern": "⁣​‌‌​‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/imax.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ai",
+      "groupId": "vis",
+      "name": "AI UPSCALE",
+      "pattern": "⁣​‌‌‌​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ai.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-atmos",
+      "groupId": "aud",
+      "name": "ATMOS",
+      "pattern": "⁣​‌‌‌​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/atmos.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-truehd",
+      "groupId": "aud",
+      "name": "TRUEHD",
+      "pattern": "⁣​‌‌‌‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/truehd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-dtsx",
+      "groupId": "aud",
+      "name": "DTS:X",
+      "pattern": "⁣​‌‌‌‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/dtsx.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-dtshdma",
+      "groupId": "aud",
+      "name": "DTS-HD MA",
+      "pattern": "⁣‌​​​​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/dtshdma.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-dtshd",
+      "groupId": "aud",
+      "name": "DTS-HD",
+      "pattern": "⁣‌​​​​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/dtshd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-dts",
+      "groupId": "aud",
+      "name": "DTS",
+      "pattern": "⁣‌​​​‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/dts.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ddplus",
+      "groupId": "aud",
+      "name": "DD+",
+      "pattern": "⁣‌​​​‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ddplus.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-dd",
+      "groupId": "aud",
+      "name": "DD",
+      "pattern": "⁣‌​​‌​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/dd.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-aac",
+      "groupId": "aud",
+      "name": "AAC",
+      "pattern": "⁣‌​​‌​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/aac.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-flac",
+      "groupId": "aud",
+      "name": "FLAC",
+      "pattern": "⁣‌​​‌‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/flac.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-opus",
+      "groupId": "aud",
+      "name": "OPUS",
+      "pattern": "⁣‌​​‌‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/opus.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-pcm",
+      "groupId": "aud",
+      "name": "PCM",
+      "pattern": "⁣‌​‌​​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/pcm.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ch71",
+      "groupId": "ch",
+      "name": "7.1",
+      "pattern": "⁣‌​‌​​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ch71.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ch61",
+      "groupId": "ch",
+      "name": "6.1",
+      "pattern": "⁣‌​‌​‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ch61.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ch51",
+      "groupId": "ch",
+      "name": "5.1",
+      "pattern": "⁣‌​‌​‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ch51.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ch20",
+      "groupId": "ch",
+      "name": "STEREO",
+      "pattern": "⁣‌​‌‌​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ch20.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-av1",
+      "groupId": "enc",
+      "name": "AV1",
+      "pattern": "⁣‌​‌‌​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/av1.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-hevc",
+      "groupId": "enc",
+      "name": "HEVC",
+      "pattern": "⁣‌​‌‌‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/hevc.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-avc",
+      "groupId": "enc",
+      "name": "AVC",
+      "pattern": "⁣‌​‌‌‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/avc.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-legacy",
+      "groupId": "enc",
+      "name": "LEGACY CODEC",
+      "pattern": "⁣‌‌​​​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/legacy.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-en",
+      "groupId": "lang",
+      "name": "EN",
+      "pattern": "⁣‌‌​​​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/en.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-es",
+      "groupId": "lang",
+      "name": "ES",
+      "pattern": "⁣‌‌​​‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/es.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-fr",
+      "groupId": "lang",
+      "name": "FR",
+      "pattern": "⁣‌‌​​‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/fr.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-de",
+      "groupId": "lang",
+      "name": "DE",
+      "pattern": "⁣‌‌​‌​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/de.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-it",
+      "groupId": "lang",
+      "name": "IT",
+      "pattern": "⁣‌‌​‌​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/it.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-pt",
+      "groupId": "lang",
+      "name": "PT",
+      "pattern": "⁣‌‌​‌‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/pt.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ja",
+      "groupId": "lang",
+      "name": "JA",
+      "pattern": "⁣‌‌​‌‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ja.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ko",
+      "groupId": "lang",
+      "name": "KO",
+      "pattern": "⁣‌‌‌​​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ko.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-hi",
+      "groupId": "lang",
+      "name": "HI",
+      "pattern": "⁣‌‌‌​​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/hi.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-multi",
+      "groupId": "lang",
+      "name": "MULTI AUDIO",
+      "pattern": "⁣‌‌‌​‌​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/multi.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-ensub",
+      "groupId": "sub",
+      "name": "EN SUBS",
+      "pattern": "⁣‌‌‌​‌‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/ensub.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-subs",
+      "groupId": "sub",
+      "name": "SUBS",
+      "pattern": "⁣‌‌‌‌​​⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/subs.png?v=1",
+      "isEnabled": true
+    },
+    {
+      "id": "capsule-dub",
+      "groupId": "sub",
+      "name": "DUBBED",
+      "pattern": "⁣‌‌‌‌​‌⁤",
+      "imageURL": "https://raw.githubusercontent.com/codyt98/nuvio-badges/main/sets/capsule/badges/dub.png?v=1",
+      "isEnabled": true
+    }
+  ]
+}

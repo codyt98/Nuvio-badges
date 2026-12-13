@@ -12,3 +12,6 @@ https://raw.githubusercontent.com/codyt98/nuvio-badges/main/badges.json
 
 ## Quiet pack (61 badges + formatter)
 See [quiet/](quiet/README.md).
+
+## 10 more sets (Outline, Ink, Frost, Paper, Slate, Small Caps, Capsule, Underline, Duotone, Midnight Gold)
+See [sets/](sets/README.md). All share Quiet's markers, so formatters and badge sets mix and match.
