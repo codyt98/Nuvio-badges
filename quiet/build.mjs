@@ -92,9 +92,9 @@ writeFileSync(DIR + 'formatter-name.txt', name + '\n');
 writeFileSync(DIR + 'formatter-description.txt', description + '\n');
 
 // --- Nuvio JSON
-const groups = GROUPS.map(([id, name, color]) => ({ id, name, color: '#00000000', borderColor: color, isExpanded: true }));
-const filter = (id, g, nm, pattern) => ({ id: 'quiet-' + id, groupId: g, name: nm, pattern, imageURL: BASE + id + '.png',
-  isEnabled: true, tagColor: '#00000000', tagStyle: 'bordered', textColor: '#FFFFFF', borderColor: GROUPS.find(x => x[0] === g)[2] });
+const groups = GROUPS.map(([id, name, color]) => ({ id, name, color: '#C9CDD3', isExpanded: true }));
+const filter = (id, g, nm, pattern) => ({ id: 'quiet-' + id, groupId: g, name: nm, pattern, imageURL: BASE + id + '.png?v=2',
+  isEnabled: true, tagColor: '', tagStyle: '', textColor: '', borderColor: '' });
 writeFileSync(DIR + 'quiet.json', JSON.stringify({ name: 'Quiet', groups,
   filters: B.map(([id, g, nm], i) => filter(id, g, nm, marker(i + 1))) }, null, 2));
 writeFileSync(DIR + 'quiet-player.json', JSON.stringify({ name: 'Quiet Player', groups,
@@ -125,13 +125,20 @@ const ICONS = {
   cc: `<rect ${S} x="2" y="5" width="20" height="14" rx="3"/><path ${S} d="M10 10a2.5 2.5 0 1 0 0 4M17 10a2.5 2.5 0 1 0 0 4"/>`,
   mic: `<rect ${S} x="9" y="2" width="6" height="12" rx="3"/><path ${S} d="M5 11a7 7 0 0 0 14 0M12 18v4"/>`,
 };
+const HERO = new Set(['4k','remux','dv','hdr10plus','atmos']);
+const DIM = new Set(['sd','720p','webrip','hdrip','dvd','hdtv','10bit','sdr','dd','aac','opus','pcm','ch51','ch20','ch61','avc','legacy','subs']);
+const tier = id => HERO.has(id) ? 'hero' : DIM.has(id) ? 'dim' : 'std';
 const css = `body{margin:0;background:transparent;padding:4px;display:flex;flex-wrap:wrap;align-content:flex-start;gap:8px}
-.b{height:32px;display:inline-flex;align-items:center;gap:5px;padding:0 3px;color:#F4F5F7;font-family:Inter,sans-serif;white-space:nowrap}
-.b svg{width:19px;height:19px;flex:none}
-.m{font-weight:800;font-size:19px;letter-spacing:.02em;line-height:1}
-.s{display:flex;flex-direction:column;justify-content:center;font-weight:800;font-size:7.6px;letter-spacing:.14em;line-height:1.12;opacity:.82}
-.f{font-family:'Noto Color Emoji';font-size:18px;line-height:1}`;
-const art = ([id, , , , , a]) => `<div class="b" id="b-${id}">${a.f ? `<span class="f">${a.f}</span>` : ''}${a.i ? `<svg viewBox="0 0 24 24">${ICONS[a.i]}</svg>` : ''}<span class="m">${a.m}</span>${a.s ? `<span class="s">${a.s.filter(Boolean).map(t => `<span>${t}</span>`).join('')}</span>` : ''}</div>`;
+.b{height:32px;box-sizing:border-box;border-radius:7px;display:inline-flex;align-items:center;gap:5px;padding:0 10px;font-family:Inter,sans-serif;white-space:nowrap}
+.std{background:linear-gradient(180deg,#24272D,#17191E);border:1.5px solid rgba(255,255,255,.17);color:#E8EAED;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.dim{background:#15171B;border:1.5px solid rgba(255,255,255,.10);color:#959BA4}
+.hero{background:linear-gradient(180deg,#F5F6F8,#C8CCD2);border:1.5px solid rgba(255,255,255,.6);color:#111318;box-shadow:inset 0 -1.5px 0 rgba(0,0,0,.18)}
+.b svg{width:18px;height:18px;flex:none}
+#b-instant svg{color:#F5B841}
+.m{font-weight:800;font-size:17px;letter-spacing:.05em;line-height:1}
+.s{display:flex;flex-direction:column;justify-content:center;font-weight:800;font-size:7.2px;letter-spacing:.14em;line-height:1.12;opacity:.75}
+.f{font-family:'Noto Color Emoji';font-size:16px;line-height:1}`;
+const art = ([id, , , , , a]) => `<div class="b ${tier(id)}" id="b-${id}">${a.f ? `<span class="f">${a.f}</span>` : ''}${a.i ? `<svg viewBox="0 0 24 24">${ICONS[a.i]}</svg>` : ''}<span class="m">${a.m}</span>${a.s ? `<span class="s">${a.s.filter(Boolean).map(t => `<span>${t}</span>`).join('')}</span>` : ''}</div>`;
 mkdirSync(DIR + 'badges', { recursive: true });
 const browser = await chromium.launch();
 const page = await browser.newPage({ deviceScaleFactor: 2 });
@@ -139,7 +146,7 @@ await page.setContent(`<html><head><style>${css}</style></head><body>${B.map(art
 await page.evaluate(() => document.fonts.ready);
 for (const b of B) await page.locator('#b-' + b[0]).screenshot({ path: DIR + 'badges/' + b[0] + '.png', omitBackground: true });
 // preview: badges inside Nuvio-like bordered chips on a dark card
-const chip = b => `<div style="height:40px;box-sizing:border-box;border:2px solid ${'#' + GROUPS.find(g => g[0] === b[1])[2].slice(3)}${GROUPS.find(g => g[0] === b[1])[2].slice(1, 3)};border-radius:8px;padding:2px 4px;display:flex;align-items:center">${art(b)}</div>`;
+const chip = b => art(b);
 const p2 = await browser.newPage({ deviceScaleFactor: 2, viewport: { width: 760, height: 100 } });
 await p2.setContent(`<html><head><style>${css} body{background:#111317;padding:18px;width:720px;gap:8px}</style></head><body>${B.map(chip).join('')}</body></html>`);
 await p2.evaluate(() => document.fonts.ready);
