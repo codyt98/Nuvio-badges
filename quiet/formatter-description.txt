@@ -1,3 +1,5 @@
-{stream.title::exists["{stream.title::title}"||""]}{? ({stream.year})?}{? · {stream.seasonEpisode::join(' ')}?}
-{?🏷️ {stream.releaseGroup}  ?}{stream.bitrate::>0["📊 {stream.bitrate::sbitrate}  "||""]}{stream.seeders::>0["🌱 {stream.seeders}  "||""]}{?🔍 {stream.indexer}?}
-{?ℹ️ {stream.message}?}
+{stream.upscaled::istrue["🔼 Upscaled  "||""]}{stream.visualTags::in('SDR')::and::stream.visualTags::in('DV','HDR','HDR10','HDR10+','HLG')["⚠️ HDR/SDR conflict"||""]}
+{?📦 {stream.container::upper}?}{stream.container::exists::and::stream.releaseGroup::exists["  ·  "||""]}{?👥 {stream.releaseGroup}?}
+{stream.size::>0["💾 {stream.size::sbytes}"||""]}{stream.folderSize::neq::stream.size::and::stream.seasonPack::istrue::and::stream.folderSize::>0[" / {stream.folderSize::sbytes}"||""]}{stream.bitrate::>0["{stream.size::>0["  ·  "||""]}📶 {stream.bitrate::sbitrate}"||""]}{stream.age::exists["{stream.size::>0::or::stream.bitrate::>0["  ·  "||""]}🕐 {stream.age}"||""]}
+{?🧩 {addon.name::truncate(16)}?}{?  ·  🔍 {stream.indexer::truncate(18)}?}{stream.private::istrue[" 🔐"||""]}{stream.freeleech::istrue[" 🆓"||""]}{stream.proxied::istrue[" 🛡️"||""]}
+{?💬 {stream.message}?}

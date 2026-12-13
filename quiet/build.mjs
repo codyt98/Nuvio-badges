@@ -84,10 +84,14 @@ const esc = s => [...s].map(c => '\\u' + c.charCodeAt(0).toString(16).toUpperCas
 
 // --- formatter
 const markers = B.map(([, , , cond], i) => `{${cond}["${marker(i + 1)}"||""]}`).join('');
-const name = `{addon.name}{? · {service.shortName}?}${markers}`;
-const description = `{stream.title::exists["{stream.title::title}"||""]}{? ({stream.year})?}{? · {stream.seasonEpisode::join(' ')}?}
-{?🏷️ {stream.releaseGroup}  ?}{stream.bitrate::>0["📊 {stream.bitrate::sbitrate}  "||""]}{stream.seeders::>0["🌱 {stream.seeders}  "||""]}{?🔍 {stream.indexer}?}
-{?ℹ️ {stream.message}?}`;
+// Title: stream type, service + cache state, resolution and source as text, seeders when not cached.
+const name = `{stream.type::in('debrid')["🔗 "||""]}{stream.type::in('p2p')["🧲 P2P"||""]}{stream.type::in('usenet','stremio-usenet')["📰 "||""]}{stream.type::in('http')["🌐 "||""]}{?{service.shortName}?}{service.cached::istrue[" ⚡"||""]}{service.cached::isfalse[" ⏳"||""]}{service.shortName::exists::or::stream.type::in('p2p')["{stream.resolution::in('2160p','1440p','1080p','720p','576p','480p','360p','240p','144p')::or::stream.quality::in('BluRay REMUX','BluRay','WEB-DL','WEBRip','HDRip','HC HD-Rip','DVD REMUX','DVDRip','HDTV','CAM','TS','TC','SCR')["  ·  "||""]}"||""]}{stream.resolution::exists::and::stream.resolution::in('Unknown')::isfalse["{stream.resolution::replace('2160p','4K')::replace('1440p','2K')}"||""]}{stream.quality::exists::and::stream.quality::in('Unknown')::isfalse[" {stream.quality::replace('BluRay REMUX','Remux')::replace('BluRay','Blu-ray')::replace('HC HD-Rip','HDRip')::replace('DVD REMUX','DVD Remux')}"||""]}{stream.type::in('p2p')::and::stream.seeders::>0["  🌱 {stream.seeders}"||""]}{service.cached::isfalse::and::stream.seeders::>0["  🌱 {stream.seeders}"||""]}${markers}`;
+// Description (layout inspired by Kanso): warnings, file, size/bitrate/age, source, message.
+const description = `{stream.upscaled::istrue["🔼 Upscaled  "||""]}{stream.visualTags::in('SDR')::and::stream.visualTags::in('DV','HDR','HDR10','HDR10+','HLG')["⚠️ HDR/SDR conflict"||""]}
+{?📦 {stream.container::upper}?}{stream.container::exists::and::stream.releaseGroup::exists["  ·  "||""]}{?👥 {stream.releaseGroup}?}
+{stream.size::>0["💾 {stream.size::sbytes}"||""]}{stream.folderSize::neq::stream.size::and::stream.seasonPack::istrue::and::stream.folderSize::>0[" / {stream.folderSize::sbytes}"||""]}{stream.bitrate::>0["{stream.size::>0["  ·  "||""]}📶 {stream.bitrate::sbitrate}"||""]}{stream.age::exists["{stream.size::>0::or::stream.bitrate::>0["  ·  "||""]}🕐 {stream.age}"||""]}
+{?🧩 {addon.name::truncate(16)}?}{?  ·  🔍 {stream.indexer::truncate(18)}?}{stream.private::istrue[" 🔐"||""]}{stream.freeleech::istrue[" 🆓"||""]}{stream.proxied::istrue[" 🛡️"||""]}
+{?💬 {stream.message}?}`;
 writeFileSync(DIR + 'formatter-name.txt', name + '\n');
 writeFileSync(DIR + 'formatter-description.txt', description + '\n');
 
